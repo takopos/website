@@ -37,7 +37,8 @@
     "onlineOrdering": "線上點餐系統",
     "kitchenDisplay": "廚房看板",
     "chainPos": "連鎖管理",
-    "productLines": "產品線"
+    "productLines": "產品線",
+    "downloads": "下載專區"
   },
   "hero": {
     "headline": "尖峰出餐穩住，從單店走到連鎖",
@@ -1146,7 +1147,8 @@
       }
     },
     "ctaTitle": "想看 AI 怎麼跑在你的菜單上？",
-    "ctaBody": "帶一份真實菜單預約介紹，我們用實際模組走一遍建檔、翻譯與報表。"
+    "ctaBody": "帶一份真實菜單預約介紹，我們用實際模組走一遍建檔、翻譯與報表。",
+    "seeDownloads": "下載 APP"
   },
   "productLines": {
     "title": "先選對系統，再談上線",
@@ -1335,6 +1337,60 @@
       "seeAllLines": "看全部產品線",
       "relatedTposAi": "了解 TPOS AI",
       "relatedChoose": "餐飲 POS 怎麼選"
+    }
+  },
+  "downloadsPage": {
+    "metaTitle": "TPOS AI APP 下載專區｜主收銀、副收銀、KDS、打卡",
+    "metaDescription": "下載 TPOS AI 最新 Android APP：主收銀、副收銀、廚房 KDS、員工打卡與電子發票。版本與連結隨後台發布自動更新。",
+    "h1": "TPOS AI APP 下載專區",
+    "lead": "取得現場所需的 Android APP。下載連結與版號會在後台發布新版本後自動更新，不必再找業務要檔案。",
+    "seeTposAi": "了解 TPOS AI",
+    "autoUpdateNote": "連結來源：TPOS 正式環境最新已發布版本（約每 5 分鐘同步一次）。",
+    "downloadApk": "下載 APK",
+    "unavailable": "暫無檔案",
+    "comingSoon": "此 APP 尚無已發布安裝檔，上線後會自動出現下載按鈕。",
+    "releaseNotesLabel": "本次更新",
+    "faqTitle": "下載常見問題",
+    "apps": {
+      "tpos-host": {
+        "name": "TPOS 主收銀",
+        "summary": "門市核心點餐、結帳、桌況與列印控制的主機 APP。",
+        "fit": "安裝於主收銀／櫃台平板或一體機，作為現場主機。"
+      },
+      "tpos-handheld": {
+        "name": "TPOS 副收銀",
+        "summary": "桌邊點餐、加點與簡易結帳的行動／副機 APP。",
+        "fit": "適合服務人員手持點餐，或需要第二台收銀裝置的店型。"
+      },
+      "tpos-kds": {
+        "name": "TPOS KDS",
+        "summary": "廚房出餐看板，依站別顯示訂單與出餐狀態。",
+        "fit": "裝在廚房螢幕或出餐區，取代紙本廚房單。"
+      },
+      "tpos-attendance": {
+        "name": "TPOS 員工打卡",
+        "summary": "門市員工上下班打卡與名單同步。",
+        "fit": "打卡機／平板專用，與門市員工主檔連動。"
+      },
+      "tpos-einvoice": {
+        "name": "TPOS 電子發票",
+        "summary": "電子發票相關現場輔助 APP。",
+        "fit": "依門市電子發票設備與導入需求啟用。"
+      }
+    },
+    "faqs": {
+      "q1": {
+        "q": "為什麼下載的是 APK？",
+        "a": "TPOS AI 現場 APP 目前以 Android 為主，經授權管道發佈安裝檔。若裝置有安裝限制，請由店內 IT／導入人員協助允許來源。"
+      },
+      "q2": {
+        "q": "版本會自動更新嗎？",
+        "a": "會。官網讀取 TPOS 後台「已發布」的最新版；營運發布新版後，下載專區的連結與版號會自動換成最新檔。"
+      },
+      "q3": {
+        "q": "安裝後還要怎麼設定？",
+        "a": "安裝後需依導入流程連線門市與權限設定。若是新店導入，建議先預約體驗，由顧問協助上線。"
+      }
     }
   }
 }

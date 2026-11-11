@@ -44,7 +44,8 @@ export async function Footer() {
                     link.key === "onlineOrdering" ||
                     link.key === "kitchenDisplay" ||
                     link.key === "chainPos" ||
-                    link.key === "tposAi"
+                    link.key === "tposAi" ||
+                    link.key === "downloads"
                       ? tNav(link.key)
                       : t(link.key)}
                   </Link>

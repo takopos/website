@@ -17,6 +17,7 @@ const corePaths: Array<{
   { path: "/product-lines", priority: 0.98, changeFrequency: "weekly" },
   { path: "/dining-pos", priority: 0.95, changeFrequency: "weekly" },
   { path: "/tpos-ai", priority: 0.95, changeFrequency: "weekly" },
+  { path: "/downloads", priority: 0.92, changeFrequency: "daily" },
   { path: "/2dfire", priority: 0.9, changeFrequency: "monthly" },
   { path: "/eats365", priority: 0.9, changeFrequency: "monthly" },
   { path: "/speedorder", priority: 0.9, changeFrequency: "monthly" },

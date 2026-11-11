@@ -37,7 +37,8 @@
     "onlineOrdering": "Gọi món online",
     "kitchenDisplay": "Màn hình bếp",
     "chainPos": "Quản lý chuỗi",
-    "productLines": "Dòng sản phẩm"
+    "productLines": "Dòng sản phẩm",
+    "downloads": "Tải xuống"
   },
   "hero": {
     "headline": "Giờ cao điểm ổn định, sẵn sàng mở chuỗi",
@@ -1146,7 +1147,8 @@
       }
     },
     "ctaTitle": "Muốn chạy AI trên thực đơn thật?",
-    "ctaBody": "Đặt lịch giới thiệu với menu thật."
+    "ctaBody": "Đặt lịch giới thiệu với menu thật.",
+    "seeDownloads": "Tải ứng dụng"
   },
   "productLines": {
     "title": "Choose the right system first",
@@ -1335,6 +1337,60 @@
       "seeAllLines": "View all product lines",
       "relatedTposAi": "Explore TPOS AI",
       "relatedChoose": "How to choose a restaurant POS"
+    }
+  },
+  "downloadsPage": {
+    "metaTitle": "TPOS AI app downloads｜Host, handheld, KDS, attendance",
+    "metaDescription": "Download the latest TPOS AI Android apps: host POS, handheld, kitchen KDS, attendance, and e-invoice. Links update automatically when a release is published.",
+    "h1": "TPOS AI app downloads",
+    "lead": "Get the Android apps used on the restaurant floor. Download links and version numbers update automatically after each published release.",
+    "seeTposAi": "About TPOS AI",
+    "autoUpdateNote": "Source: latest published builds from the TPOS production API (synced about every 5 minutes).",
+    "downloadApk": "Download APK",
+    "unavailable": "Unavailable",
+    "comingSoon": "No published build yet. The download button will appear automatically when a release is published.",
+    "releaseNotesLabel": "What’s new",
+    "faqTitle": "Download FAQ",
+    "apps": {
+      "tpos-host": {
+        "name": "TPOS Host POS",
+        "summary": "Core ordering, checkout, table status, and print control for the store host.",
+        "fit": "Install on the main counter tablet or all-in-one host device."
+      },
+      "tpos-handheld": {
+        "name": "TPOS Handheld",
+        "summary": "Tableside ordering, add-ons, and light checkout on a secondary device.",
+        "fit": "For servers with handhelds or stores that need a second POS."
+      },
+      "tpos-kds": {
+        "name": "TPOS KDS",
+        "summary": "Kitchen display board with station routing and ticket status.",
+        "fit": "Mount on kitchen screens to replace paper tickets."
+      },
+      "tpos-attendance": {
+        "name": "TPOS Attendance",
+        "summary": "Clock-in / clock-out with synced staff lists.",
+        "fit": "For attendance tablets linked to store staff records."
+      },
+      "tpos-einvoice": {
+        "name": "TPOS E-Invoice",
+        "summary": "On-site helper app for e-invoice workflows.",
+        "fit": "Enabled based on store e-invoice hardware and rollout needs."
+      }
+    },
+    "faqs": {
+      "q1": {
+        "q": "Why is the download an APK?",
+        "a": "TPOS AI floor apps are Android-first and distributed as authorized installers. If the device blocks unknown sources, ask your IT or onboarding contact to allow installation."
+      },
+      "q2": {
+        "q": "Do versions update automatically?",
+        "a": "Yes. This page reads the latest published release from TPOS. When ops publishes a new build, the download link and version here update automatically."
+      },
+      "q3": {
+        "q": "What happens after install?",
+        "a": "Apps still need store connection and permission setup. For a new rollout, book a demo so an advisor can guide go-live."
+      }
     }
   }
 }

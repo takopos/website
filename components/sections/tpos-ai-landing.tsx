@@ -78,6 +78,15 @@ export async function TposAiLanding() {
             />
             <Button
               nativeButton={false}
+              render={<Link href="/downloads" />}
+              variant="outline"
+              size="lg"
+              className="h-11 px-5 text-sm"
+            >
+              {t("seeDownloads")}
+            </Button>
+            <Button
+              nativeButton={false}
               render={<Link href="/dining-pos" />}
               variant="outline"
               size="lg"
