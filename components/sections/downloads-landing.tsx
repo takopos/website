@@ -3,6 +3,7 @@ import {
   Clock3,
   Download,
   MonitorSmartphone,
+  Nfc,
   Receipt,
   TabletSmartphone,
   type LucideIcon,
@@ -23,6 +24,7 @@ const iconMap: Record<(typeof tposApps)[number]["icon"], LucideIcon> = {
   MonitorSmartphone,
   TabletSmartphone,
   ChefHat,
+  Nfc,
   Clock3,
   Receipt,
 };

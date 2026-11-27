@@ -1367,6 +1367,11 @@
         "summary": "Kitchen display board with station routing and ticket status.",
         "fit": "Mount on kitchen screens to replace paper tickets."
       },
+      "tpos-rfid-kitchen": {
+        "name": "TPOS Kitchen RFID",
+        "summary": "Bind plated dishes to RFID trays and track ingredient usage at close.",
+        "fit": "Project install on kitchen RFID readers; configure tray tags in cloud first."
+      },
       "tpos-attendance": {
         "name": "TPOS Attendance",
         "summary": "Clock-in / clock-out with synced staff lists.",

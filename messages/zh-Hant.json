@@ -1367,6 +1367,11 @@
         "summary": "廚房出餐看板，依站別顯示訂單與出餐狀態。",
         "fit": "裝在廚房螢幕或出餐區，取代紙本廚房單。"
       },
+      "tpos-rfid-kitchen": {
+        "name": "TPOS 廚房 RFID",
+        "summary": "廚房掃盤綁定出菜內容，關帳計算餐盤原料消耗。",
+        "fit": "專案安裝於廚房 RFID 讀寫設備；需雲端完成餐盤標籤對照。"
+      },
       "tpos-attendance": {
         "name": "TPOS 員工打卡",
         "summary": "門市員工上下班打卡與名單同步。",

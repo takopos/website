@@ -29,6 +29,7 @@ export async function generateMetadata({
       "TPOS 主收銀",
       "TPOS 副收銀",
       "TPOS KDS",
+      "TPOS 廚房 RFID",
       "TPOS 打卡",
       "餐飲 POS APK",
       "TAKOPOS",
